@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+int main() {
+  double first;
+    cout << "Enter your first number: ";
+    cin>>first;
+  
+    double second;
+    cout << "Enter your second number: ";
+    cin>>second;
+    double sum = first+ second;
+    cout<<"The sum of the first two numbers is "<<sum;
+}
